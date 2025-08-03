@@ -1,0 +1,14 @@
+{
+  "name": "roblox-rank-bot",
+  "version": "1.0.0",
+  "description": "A bot to promote users in a Roblox group",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "noblox.js": "^4.15.0"
+  }
+}
